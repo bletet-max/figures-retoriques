@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ca-valencia"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>El diari d’Anne Frank · Tres fragments</title><style>*{box-sizing:border-box}:root{--ink:#1c2a2d;--red:#a3302b;--teal:#1d5c60;--line:#c3cfcd;--bg:#eef2f1}
+html{font-size:19px}body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.6 "Atkinson Hyperlegible",Verdana,"Segoe UI",sans-serif}
+body:before{content:"";display:block;height:34px;background:repeating-linear-gradient(0deg,rgba(163,48,43,.6) 0 8px,transparent 8px 17px),repeating-linear-gradient(90deg,rgba(163,48,43,.6) 0 8px,transparent 8px 17px),#f5e6df}
+main{max-width:980px;margin:auto;padding:28px 18px 70px}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;text-wrap:balance;margin:0 0 .5em}h1{font-size:2.3rem}h2{font-size:1.5rem;margin-top:1.4em}h3{font-size:1.25rem}
+p{margin:0 0 .8em}a{color:var(--teal)}.kick{color:var(--red);font-weight:700;margin:0 0 .3em}.lead{font-size:1.1rem;max-width:40em}
+.name{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:700}input:not([type=radio]):not([type=checkbox]):not([type=range]),select,textarea{font:inherit;color:inherit;background:#fff;border:2px solid #6d8482;border-radius:6px;padding:8px 10px;max-width:100%}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:18px;margin:30px 0}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;color:inherit;text-decoration:none;display:flex;flex-direction:column}.card:hover{border-color:var(--teal)}.card h2{margin:.2em 0 .3em}.num{color:var(--red);font-weight:700}.dt{font-weight:700}.meta{font-size:.9rem;margin:0 0 .5em}.prog{height:10px;background:#dbe4e2;border-radius:5px;overflow:hidden;margin:auto 0 6px}.prog i{display:block;height:100%;background:var(--teal)}
+.btn{display:inline-block;font:inherit;font-weight:700;background:var(--teal);color:#fff;border:2px solid var(--teal);border-radius:8px;padding:9px 18px;cursor:pointer;text-decoration:none}.btn.alt{background:#fff;color:var(--teal)}:focus-visible{outline:3px solid #d98a00;outline-offset:2px}[hidden]{display:none!important}
+.read,.act{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;margin:0 0 22px}.read h2{margin-top:0}.clock{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}.clock output{font:700 2.2rem Georgia,serif;font-variant-numeric:tabular-nums;min-width:3.2em}
+.steps{list-style:none;padding:0;margin:0}.steps li{border-top:1px solid var(--line);padding:12px 0}.steps li{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}.pg{flex:none;padding:5px 12px;font-size:.9rem}.steps label{display:flex;gap:14px;cursor:pointer}.steps em{color:#4a5f5f;font-style:normal;font-size:.9rem}input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none;margin:4px 0 0;accent-color:var(--teal)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.toc a{background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 12px;text-decoration:none;font-size:.9rem}.toc .ok{background:#d9ebe4}.toc .ok:after{content:" ✓"}
+.act header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.tag{font-size:.82rem;background:#dfeaea;border-radius:5px;padding:2px 10px}.tag.o{background:#f6e3c4}.sc{margin-left:auto;color:var(--teal)}
+fieldset{border:0;border-left:4px solid var(--line);margin:0 0 18px;padding:0 0 0 14px;min-width:0}legend{font-weight:700;padding:0;margin-bottom:6px}.opts label{display:flex;gap:10px;padding:6px 8px;border-radius:6px;cursor:pointer}.opts label:hover{background:#edf3f2}.opts.in{display:flex;flex-wrap:wrap;gap:6px}.opts.in label{border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px;align-items:center;border-left:4px solid var(--line);padding:8px 0 8px 14px;margin-bottom:10px}.row>span{font-weight:700}.row select,.row input[type=range]{width:100%;accent-color:var(--teal)}
+.good{border-color:#2d7d4f!important;background:#e6f3ea}.bad{border-color:#b5362f!important;background:#fbeae7}fieldset.good,fieldset.bad{background:none}fieldset.good legend:after,.row.good>span:after,.ord .good>span:after{content:" ✓";color:#226840}fieldset.bad legend:after,.row.bad>span:after,.ord .bad>span:after{content:" ✗";color:#a3302b}
+.exp{background:#e6f3ea;border-radius:6px;padding:8px 12px;margin:6px 0}.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 6px}.msg{margin:0;font-weight:700}
+.ord{padding:0;list-style:none;counter-reset:n}.ord li{counter-increment:n;display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:8px}.ord li:before{content:counter(n);font:700 1.2rem Georgia,serif;color:var(--red);width:1.2em}.ord span{flex:1}.ord button{font:700 1.1rem sans-serif;width:44px;height:44px;flex:none;border:2px solid var(--teal);background:#fff;color:var(--teal);border-radius:8px;cursor:pointer}.ord button:disabled{opacity:.25}
+.bank{display:flex;flex-wrap:wrap;gap:8px}.bank span{background:#f6ecd9;border-radius:5px;padding:3px 10px}.cloze{line-height:2.7}.cloze select{padding:3px 6px}
+.word{margin-bottom:16px;padding:8px 10px;border-left:4px solid var(--line)}.word p{margin:0 0 6px;font-weight:700}.cells{display:flex;flex-wrap:wrap;gap:5px}.cells>span{text-align:center}.cells input:not([type=range]){width:40px;height:44px;padding:0!important;text-align:center;font-weight:700}.cells .hi input:not([type=range]):not([type=radio]):not([type=checkbox]){background:#f9dc9a}.cells small{display:block}
+.area{display:block;margin:14px 0}.area span{display:block;font-weight:700;margin-bottom:5px}textarea{width:100%;resize:vertical}.cnt{font-weight:700}.okc{color:#226840}.chart svg{width:100%;height:auto}.pos{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;font-weight:700}.pos input{width:100%;accent-color:var(--teal)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}.mem button{font:inherit;font-weight:700;line-height:1.25;min-height:92px;border:2px solid var(--teal);border-radius:8px;background:var(--teal);color:#fff;cursor:pointer;padding:5px;overflow-wrap:anywhere}.mem .up{background:#fff;color:var(--ink)}.mem .good{background:#e6f3ea}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:8px 10px}.ans{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 0;font-size:.92rem}
+.vh{position:absolute;width:1px;height:1px;opacity:0}.btn:focus-within{outline:3px solid #d98a00;outline-offset:2px}#pv{width:100%;height:85vh;border:2px solid var(--line);border-radius:8px;margin:12px 0;background:#fff}details{border-top:1px solid var(--line);padding-top:14px}summary{font-weight:700;cursor:pointer;margin-bottom:8px}
+@media(max-width:620px){html{font-size:17px}h1{font-size:1.9rem}.row{grid-template-columns:1fr;gap:6px}.mem{grid-template-columns:repeat(3,minmax(0,1fr))}.cells input:not([type=range]){width:31px}th,td{padding:6px}}
+@media print{body{background:#fff}.bar,.back,#pv{display:none}}
+</style></head><body><main></main><script>const F=[
+{id:'f1',t:'La nit dels lladres',d:'Del 4 al 14 d’abril de 1944',pg:'202–214',min:45,
+why:'Anne decidix què vol ser de gran i, pocs dies després, viu la nit de més por de tot el diari.',
+steps:[['4 d’abril',6,202,'Anne parla del seu futur. Què vol ser? Per què escriu?'],
+['6 d’abril',2,204,'La llista de les seues aficions. Amb quina coincidixes?'],
+['11 d’abril · fins que pugen del magatzem',12,204,'El coixí de Dussel, els lladres i el crit. Qui baixa? Qui es queda dalt?'],
+['11 d’abril · la nit a les fosques',12,207,'Els passos a l’escala i l’espera. Quin és el pitjor moment?'],
+['11 d’abril · l’endemà i la reflexió final',9,210,'Qui ve a ajudar-los? Què pensa Anne sobre ser jueva i sobre el seu futur?'],
+['14 d’abril',4,213,'Com està l’ambient a l’Annex després de l’ensurt?']],
+acts:[
+{k:'quiz',t:'Què has entés?',m:6,q:[
+['Què vol ser Anne de gran?',['Periodista o escriptora','Actriu de cine','Professora de matemàtiques'],'Ho explica el 4 d’abril: escriure l’ajuda a recuperar el coratge.'],
+['Quina assignatura no suporta?',['Les matemàtiques','La història','La mitologia'],'La història i la mitologia, en canvi, són aficions seues.'],
+['Per què s’enfada Dussel el diumenge de Pasqua?',['Anne i Peter li han agafat el coixí','Anne li ha llegit una carta','Peter ha trencat la ràdio'],'S’han endut el coixí a les golfes i té por de les puces.'],
+['Què crida el senyor Van Daan al magatzem?',['«Policia!»','«Foc!»','«Auxili!»'],'Perd els nervis i crida. Els lladres fugen corrent.'],
+['Què proposa cremar la senyora Van Daan?',['El diari d’Anne','Els llibres de Peter','Les cartilles de racionament'],'Anne s’hi nega amb totes les seues forces.'],
+['Com avisen els protectors?',['Telefonen a Koophuis','Envien una carta','Ix Peter a buscar-los'],'Preparen abans el missatge per escrit.']]},
+{k:'order',t:'Reconstruïx la nit',m:6,i:'Posa els fets en l’orde en què passen. Usa les fletxes.',o:['Dussel s’enfada perquè li falta el coixí.','Els hòmens baixen i troben els lladres al magatzem.','Una parella del carrer il·lumina el forat de la porta.','Algú intenta obrir la porta-armari.','Telefonen a Koophuis.','Arriben Henk i Miep.']},
+{k:'vf',t:'Vertader o fals',m:5,q:[['La policia descobrix l’Annex.',0,'Intenten obrir la porta-armari, però no descobrixen què hi ha darrere.'],['Anne accepta que cremen el seu diari.',0,'Diu que, si el cremen, l’hauran de cremar amb ella.'],['Després d’aquella nit, Anne diu que vol ser holandesa.',1,'Estima Holanda i la voldria com a pàtria.'],['El venedor de creïlles va veure el robatori i va avisar la policia.',0,'Ho va veure, però va preferir no ficar-s’hi.'],['Després del robatori posen normes noves.',1,'Per exemple: Peter farà rondes i no es poden obrir finestres de nit.']]},
+{k:'match',t:'Paraules i significats',m:6,i:'Tria el significat de cada paraula del fragment.',p:[['perplex','Tan sorprés que no sap què fer'],['camuflat','Dissimulat perquè no es veja'],['interrogatori','Sèrie de preguntes que fa la policia'],['proscrit','Persona expulsada o fora de la llei'],['íntegre','Honrat, que actua segons els seus principis'],['coratge','Valentia davant del perill']]},
+{k:'class',t:'Qui és qui?',m:5,i:'Classifica cada personatge.',g:['Viu amagat','Ajuda des de fora','És un perill'],c:[['Dussel',0],['Peter',0],['Margot',0],['La senyora Van Daan',0],['Miep',1],['Henk',1],['Koophuis',1],['Kraler',1],['Els lladres',2],['La policia',2]]},
+{k:'hunt',t:'Detectius del text',m:8,opt:1,i:'Torna al llibre i troba les proves. Escriu la pàgina i la informació.',q:['Una prova que la família té molta por.','Una norma nova que posen després del robatori.','Una frase d’Anne sobre el seu futur que t’agrade.']},
+{k:'write',t:'Crònica d’una nit de por',m:15,min:80,i:'Eres Peter. L’endemà contes la nit dels lladres en primera persona, amb suspens.',s:['Eren les nou i mitja de la nit quan…','De sobte, vam sentir…','Ningú no gosava…','Per fi, al matí…'],c:['He escrit en primera persona (jo, nosaltres).','He contat els fets en orde.','He usat tres connectors (de sobte, després, per fi…).','Es nota la por dels personatges.','He repassat punts, majúscules i accents.']}]},
+{id:'f2',t:'Entre la por i l’esperança',d:'Del 26 de maig al 6 de juliol de 1944',pg:'240–254',min:41,
+why:'Del moment més desesperat a la gran notícia del desembarcament. Anne fa 15 anys i troba consol mirant el cel.',
+steps:[['26 de maig',7,240,'Anne està molt desanimada. Qui porta més responsabilitat a l’Annex? Quin problema tenen amb el vàter?'],
+['Del 31 de maig al 9 de juny',8,242,'La gran notícia de la ràdio. Com reaccionen tots?'],
+['13 i 14 de juny',9,245,'Anne fa 15 anys. Com porta les crítiques dels altres?'],
+['Del 15 al 27 de juny',8,248,'La natura i les notícies de la guerra. Què li dona calma?'],
+['30 de juny i 6 de juliol',9,251,'Anne i Peter no pensen igual sobre l’esforç. Amb qui estàs d’acord?']],
+acts:[
+{k:'cloze',t:'Última hora a la ràdio',m:6,i:'Completa la notícia amb les paraules del requadre.',x:'Hui, 6 de [juny] de 1944, ha començat el [desembarcament]. Les tropes [aliades] han arribat a les platges de [Normandia], a França. A l’Annex, la [ràdio] no para i tots tornen a tindre [esperança]. [Margot] creu que Anne potser podrà tornar a l’[escola] després de l’estiu.'},
+{k:'multi',t:'La taula dels regals',m:4,i:'Anne fa 15 anys. Marca els regals que rep (n’hi ha 5).',o:[['Llibres d’història de l’art',1],['Un braçalet',1],['Un ram de peònies',1],['Formatge',1],['Bombons',1],['Una bicicleta',0],['Un gatet',0],['Unes sabates de ball',0]],e:'Les peònies són de Peter, el braçalet de Margot i el formatge de Kraler.'},
+{k:'acro',t:'La paraula amagada',m:7,i:'Respon les pistes. Les caselles destacades formen una paraula que Anne mira per la finestra.',w:[['VALERIANA',2,'Planta que li donen a Anne per a calmar els nervis'],['ALIATS',1,'Països que lluiten contra Hitler'],['JUNY',1,'Mes de l’aniversari d’Anne'],['NÚVOLS',0,'Són blancs o grisos i passen pel cel'],['NORMANDIA',4,'Regió francesa del desembarcament']],h:'LLUNA'},
+{k:'class',t:'Dins o fora?',m:5,i:'Això passa dins de l’Annex o fora?',g:['Dins de l’Annex','Fora, a la guerra'],c:[['Els desaigües s’embossen',0],['Els aliats desembarquen',1],['Celebren un aniversari',0],['L’exèrcit avança per França',1],['Anne mira la lluna des de la finestra',0],['Peter i Anne parlen de l’esforç',0],['Les tropes lluiten per ciutats com Cherbourg',1]]},
+{k:'emo',t:'El termòmetre d’Anne',m:8,i:'Mou cada barra: 0 és desesperació i 10 és esperança. Després explica el canvi. No hi ha una única resposta correcta.',e:['26 de maig: pensa en el perill','6 de juny: la notícia de la ràdio','13 de juny: fa 15 anys','Quan mira el cel i la lluna','6 de juliol: parla amb Peter'],q:'En quin moment canvia més? Per què?'},
+{k:'quiz',t:'Comprén i deduïx',m:5,opt:1,q:[
+['Per què patixen tant Miep i Kraler?',['Porten molta responsabilitat pels amagats','Estan malalts','Volen marxar d’Holanda'],'Miep ha d’interrompre la faena i Kraler està esgotat.'],
+['Què preocupa Anne de Peter?',['Que trie sempre el camí fàcil','Que no sàpia llegir','Que vulga ser soldat'],'Anne creu que cal esforçar-se per a ser feliç.'],
+['Què pensa Anne de les crítiques?',['Que sempre tenen una part de veritat','Que totes són mentida','Que no li importen gens'],'Diu que ningú no la critica tant com ella mateixa.'],
+['Per què no gaudix del tot de la natura?',['La veu a través de vidres bruts i cortines','No li agrada el camp','Té por de la nit'],'No pot eixir: només pot mirar per la finestra.']]},
+{k:'debate',t:'Debat: el camí fàcil',m:7,i:'Peter preferix el que és fàcil. Anne creu que l’esforç dona més satisfacció. On et situes?',a:'Com Peter',b:'Com Anne',q:['La meua raó principal','Un exemple de la vida real','Què em diria algú que pensa el contrari?']},
+{k:'write',t:'Un pòdcast d’un minut',m:15,min:70,i:'Escriu el guió d’un pòdcast sobre el 6 de juny de 1944 a l’Annex. Després grava’l amb el mòbil i puja’l a Aules.',s:['Bon dia! Hui viatgem a Amsterdam, al…','La notícia que tots esperaven és…','Dins de l’Annex, la gent…','Us deixem amb una pregunta:…'],c:['He saludat i he presentat el tema.','He dit què ha passat, on i quan.','He explicat com se senten els amagats.','He acabat amb una pregunta o una reflexió.','L’he llegit en veu alta i dura un minut aproximadament.']}]},
+{id:'f3',t:'Les dues Annes',d:'Del 8 de juliol a l’1 d’agost de 1944, i l’epíleg',pg:'254–266',min:41,
+why:'Les últimes pàgines: Anne es mira per dins, continua confiant en les persones i escriu l’última entrada.',
+steps:[['8 de juliol',9,254,'Maduixes i pèsols. Per què és arriscat treballar a la cuina de baix?'],
+['15 de juliol · primera mitat',8,256,'Com es descriu Anne? Què pensa del seu pare?'],
+['15 de juliol · segona mitat',8,259,'Què opina ara de Peter? En què continua creient?'],
+['21 de juliol',5,261,'Una notícia sobre Hitler. Per què s’alegra Anne?'],
+['1 d’agost',9,263,'L’última entrada. Com són les dues Annes?'],
+['Epíleg',2,266,'Què va passar després? Llig-lo a poc a poc.']],
+acts:[
+{k:'mem',t:'Memòria de parelles',m:6,i:'Gira dues cartes i troba les parelles.',p:[['Maduixes','24 caixetes'],['Pèsols','Faena avorrida'],['Otto Frank','Únic supervivent'],['21 de juliol','Atemptat fallit'],['1 d’agost','Última entrada'],['4 d’agost','Detenció']]},
+{k:'class',t:'Les dues Annes',m:5,i:'Quina Anne és? La que mostra als altres o la que amaga?',g:['La que tots veuen','La que amaga'],c:[['Alegre',0],['Superficial',0],['Fa bromes',0],['Vol tindre l’última paraula',0],['Tendra',1],['Profunda',1],['Té por que se’n riguen',1],['Seriosa',1]]},
+{k:'match',t:'Causa i conseqüència',m:6,i:'Unix cada causa amb la seua conseqüència.',p:[['Arriben 24 caixetes de maduixes,','per això fan confitura a la cuina.'],['Truquen a la porta mentre cuinen,','per això han de córrer a amagar-se.'],['El pare la tracta com una adolescent qualsevol,','per això Anne no li conta què pensa.'],['Anne havia idealitzat Peter,','per això ara se sent decebuda.'],['Un general alemany atempta contra Hitler,','per això Anne creu que la fi està més a prop.'],['Té por que se’n riguen,','per això amaga la seua part tendra.']]},
+{k:'code',t:'Missatge xifrat',m:6,i:'Cada número és una lletra. Descobrix tres paraules importants del 15 de juliol.',w:['BONDAT','PAU','IDEALS'],q:'Explica amb una frase què en pensa Anne.'},
+{k:'order',t:'Línia del temps final',m:5,i:'Posa els fets en orde.',o:['Juny de 1944: els aliats desembarquen a Normandia.','Juliol de 1944: fracassa l’atemptat contra Hitler.','1 d’agost de 1944: Anne escriu per última vegada.','4 d’agost de 1944: la policia nazi descobrix l’Annex.','Principi de 1945: Anne mor al camp de Bergen-Belsen.','1947: Otto Frank publica el diari.']},
+{k:'vf',t:'Vertader o fals',m:4,opt:1,q:[['A Anne li encanta pelar pèsols.',0,'Li pareix una faena llarguíssima i pesada.'],['Hitler mor en l’atemptat de juliol.',0,'En sobreviu.'],['Anne pensa que per als jóvens és més difícil viure amagats.',1,'Perquè encara estan formant els seus ideals.'],['Anne deixa de confiar en les persones.',0,'Malgrat tot, continua creient en la seua bondat.'],['Només sobreviu el pare.',1,'Otto Frank és l’únic dels amagats que torna.']]},
+{k:'hunt',t:'La meua cita',m:5,opt:1,i:'Busca al llibre, en les entrades del 15 de juliol o de l’1 d’agost.',q:['Copia una frase curta que t’haja impactat (i la pàgina).','Explica-la amb les teues paraules.','Per què l’has triada?']},
+{k:'write',t:'Carta a Anne',m:15,min:80,i:'Escriu una carta a Anne. Conta-li què ha passat amb el seu diari i què has aprés llegint-lo.',s:['Estimada Anne:','Potser et sorprendrà saber que…','El que més m’ha impactat és…','M’agradaria preguntar-te…'],c:['Té data, salutació i comiat.','He parlat del seu somni de ser escriptora.','He explicat què m’ha impactat i per què.','Li he fet almenys una pregunta.','He repassat punts, majúscules i accents.']}]}
+];
+const $=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstElementChild};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KEY='anne-frank-pdc';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+const perm=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const NAMES={quiz:'Test',order:'Ordenar',vf:'Vertader/fals',match:'Relacionar',class:'Classificar',hunt:'Buscar al text',write:'Escriure',cloze:'Completar',multi:'Marcar',acro:'Pistes',emo:'Gràfic',debate:'Opinar',mem:'Joc',code:'Desxifrar'};
+const OPEN=['hunt','write','emo','debate'];
+const main=document.querySelector('main');
+const BOOK='Diari%20-%20Anne%20Frank.pdf'; // PDF del llibre, en la mateixa carpeta que esta pàgina
+const WEB=location.protocol!='file:'; // a internet el llibre no hi és: cadascú tria el seu PDF
+let tick=null,pdf=null;
+const PG={f1:202,f2:240,f3:254};
+const SUM={f1:'Anne explica que vol ser escriptora i fa la llista de les seues aficions. Dies després entren lladres al magatzem i la policia arriba fins a la porta-armari, però no la descobrix. Passen la nit aterrits fins que Henk i Miep els ajuden.',
+f2:'Anne està molt desanimada, però el desembarcament dels aliats torna l’esperança a tots. Fa 15 anys, troba calma mirant el cel i discutix amb Peter perquè ell preferix el camí fàcil.',
+f3:'Entre maduixes i pèsols, Anne reflexiona sobre ella mateixa, el pare i Peter, i continua confiant en les persones. En l’última entrada conta que té dues cares. Tres dies després, els detenen.'};
+const words=s=>(s||'').trim().split(/\s+/).filter(Boolean).length;
+function done(a){const s=S[a.id]||{};
+ if(a.k=='write')return words(s.x)>=a.min;
+ if(a.k=='hunt')return a.q.every((_,i)=>words(s.x?.[i])>0);
+ if(a.k=='emo')return !!words(s.x);
+ if(a.k=='debate')return a.q.every((_,i)=>words(s.x?.[i])>0);
+ return s.best!=null}
+function status(a){const s=S[a.id]||{};if(OPEN.includes(a.k))return done(a)?'Feta':'';return s.best!=null?`${s.best}/${s.tot}`:''}
+F.forEach(f=>f.acts.forEach((a,i)=>a.id=f.id+'a'+i));
+
+function home(){clearInterval(tick);main.innerHTML=`<section class="hero"><p class="kick">4t d’ESO PDC · Lectura i activitats</p><h1>El diari d’Anne Frank</h1><p class="lead">Les últimes pàgines, en tres fragments. Primer llig amb el llibre a la mà; després fes les activitats.</p>
+<label class="name">El meu nom <input id="nm" value="${esc(S.name)}" autocomplete="off"></label></section>
+<div class="cards">${F.map((f,i)=>{const d=f.acts.filter(done).length;return `<a class="card" href="#${f.id}"><span class="num">Fragment ${i+1}</span><h2>${f.t}</h2><p class="dt">${f.d}</p><p>${f.why}</p><p class="meta">Pàgines ${f.pg}<br>Lectura: uns ${f.min} minuts</p><p class="prog"><i style="width:${d/f.acts.length*100}%"></i></p><p class="meta">${d} de ${f.acts.length} activitats fetes</p></a>`}).join('')}</div>
+<p class="foot">${WEB?"":`<a class="btn" href="${BOOK}" target="_blank">Obri el llibre sencer</a> `}<a class="btn alt" href="#informe">Veure el meu informe</a></p><p class="foot">El progrés es guarda només en este navegador.</p>`;
+ main.querySelector('#nm').oninput=e=>{S.name=e.target.value;save()}}
+
+function frag(f,n){clearInterval(tick);const r=S[f.id]||(S[f.id]={st:[]});
+ main.innerHTML=`<p class="back"><a href="#">← Els tres fragments</a></p><p class="kick">Fragment ${n+1}</p><h1>${f.t}</h1><p class="lead">${f.d} · pàgines ${f.pg}</p>
+<section class="read"><h2>1. Llig</h2><p>Obri el llibre per la data que toca. Marca cada tram quan l’acabes i pensa en la pregunta.</p>
+<div class="clock"><output>${f.min}:00</output><button class="btn" id="go">Comença</button><button class="btn alt" id="rs">Reinicia</button></div>
+<div class="bar"><button class="btn" id="bk" ${WEB?"hidden":""}>Obri el llibre</button><label class="btn ${WEB?"":"alt"}">${WEB?"Obri el meu PDF del llibre":"Tria un altre PDF"}<input type="file" accept="application/pdf,.pdf" class="vh" id="pf"></label><button class="btn alt" id="pi" hidden>Torna a l’inici del fragment</button><a class="btn alt" id="pt" target="_blank" hidden>Obri’l en una pestanya nova</a></div><p class="msg" id="pm" role="status">${WEB?'Descarrega el llibre d’Aules i tria’l ací. S’obrirà per la pàgina del fragment. L’arxiu no s’envia a cap lloc.':'El llibre s’obri per la pàgina del fragment.'}</p><iframe id="pv" title="El llibre" hidden></iframe>
+<ol class="steps">${f.steps.map((s,i)=>`<li><label><input type="checkbox" ${r.st[i]?'checked':''}><span><b>${s[0]}</b> <em>uns ${s[1]} min</em><br>${s[3]}</span></label><button class="btn alt pg" data-p="${s[2]}">Pàg. ${s[2]}</button></li>`).join('')}</ol><details><summary>Ja he llegit: comprove si ho he entés</summary><p>${SUM[f.id]}</p></details></section>
+<h2>2. Practica</h2><nav class="toc">${f.acts.map((a,i)=>`<a href="#${a.id}" data-a="${a.id}">${i+1}. ${a.t}</a>`).join('')}</nav><div id="acts"></div>
+<p class="foot"><a class="btn" href="#informe">Veure el meu informe</a></p>`;
+ main.querySelectorAll('.steps input').forEach((c,i)=>c.onchange=()=>{r.st[i]=c.checked;save()});
+ const q=x=>main.querySelector(x),view=p=>{if(!pdf)return;p=+p||PG[f.id];const u=pdf+'#page='+p,v=q('#pv'),n=v.cloneNode();n.hidden=false;n.src=u;v.replaceWith(n);q('#pt').href=u;q('#pt').hidden=q('#pi').hidden=false;q('#pm').textContent=`El fragment comença a la pàgina ${PG[f.id]} del PDF i acaba a la ${f.pg.match(/–(\d+)/)[1]}. Busca la data: ${f.steps[0][0].split(' ·')[0]}.${pdf==BOOK?' Si no es veu el llibre, prem «Tria un altre PDF».':''}`};
+ q('#pf').onchange=e=>{const x=e.target.files[0];if(!x)return;if(x.type!='application/pdf'&&!/\.pdf$/i.test(x.name)){q('#pm').textContent='Este arxiu no és un PDF. Tria’n un altre.';return}if(pdf&&pdf!=BOOK)URL.revokeObjectURL(pdf);pdf=URL.createObjectURL(new Blob([x],{type:'application/pdf'}));view()};q('#pi').onclick=()=>view();main.querySelectorAll('.pg').forEach(x=>x.onclick=()=>{if(WEB&&!pdf)q('#pm').textContent='Primer prem «Obri el meu PDF del llibre» i tria l’arxiu.';else{pdf=pdf||BOOK;view(x.dataset.p)}q('.bar').scrollIntoView()});q('#bk').onclick=()=>{pdf=pdf||BOOK;view()};view();
+ let left=f.min*60,end=0;const out=main.querySelector('output'),go=main.querySelector('#go');
+ const show=()=>out.textContent=`${left/60|0}:${String(left%60).padStart(2,'0')}`;
+ const stop=()=>{clearInterval(tick);tick=null;go.textContent='Continua'};
+ go.onclick=()=>{if(tick)return stop();if(left<=0)left=f.min*60;end=Date.now()+left*1000;go.textContent='Pausa';tick=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));show();if(!left){stop();go.textContent='Temps acabat'}},500)};
+ main.querySelector('#rs').onclick=()=>{stop();left=f.min*60;show();go.textContent='Comença'};
+ main.querySelectorAll('.toc a').forEach(l=>l.onclick=e=>{e.preventDefault();document.getElementById(l.dataset.a).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+ const box=main.querySelector('#acts');f.acts.forEach((a,i)=>box.append(act(a,i)));toc()}
+function toc(){main.querySelectorAll('.toc a').forEach(l=>{const a=F.flatMap(f=>f.acts).find(a=>a.id==l.dataset.a);l.classList.toggle('ok',done(a))});}
+
+function act(a,i){const el=$(`<section class="act" id="${a.id}"><header><span class="tag">${NAMES[a.k]}</span><span class="tag t">${a.m} min</span>${a.opt?'<span class="tag o">Ampliació</span>':''}<b class="sc">${status(a)}</b></header><h3>${i+1}. ${a.t}</h3>${a.i?`<p>${a.i}</p>`:''}<div class="b"></div></section>`);
+ const b=el.querySelector('.b'),s=S[a.id]||(S[a.id]={});
+ const upd=()=>{save();el.querySelector('.sc').textContent=status(a);toc()};
+ const score=(ok,tot)=>{s.n=(s.n||0)+1;s.tot=tot;s.best=Math.max(s.best||0,ok);upd()};
+ // grade: mark(reveal) -> [ok,total]
+ const bar=(mark,reset)=>{let tries=0;const f=$('<div class="bar"><button class="btn chk">Comprova</button><button class="btn alt sol" hidden>Mostra la solució</button><button class="btn alt rst" hidden>Torna a començar</button><p class="msg" role="status"></p></div>');const q=c=>f.querySelector(c);
+  q('.chk').onclick=()=>{const [ok,t]=mark(false);tries++;score(ok,t);q('.msg').textContent=ok==t?`Molt bé! ${ok} de ${t}.`:`${ok} de ${t}. Revisa les marcades i torna-ho a provar.`;q('.sol').hidden=ok==t||tries<2;q('.rst').hidden=false};
+  q('.sol').onclick=()=>{mark(true);q('.msg').textContent='Esta és la solució. Compara-la amb el que havies posat.';q('.chk').hidden=true;q('.sol').hidden=true};
+  q('.rst').onclick=()=>{b.innerHTML='';T[a.k]()};b.append(f)};
+ const sel=(opts)=>`<select><option value="">Tria…</option>${opts.map(o=>`<option>${esc(o)}</option>`).join('')}</select>`;
+ const cls=(e,ok)=>{e.classList.toggle('good',ok);e.classList.toggle('bad',!ok)};
+ const radios=(qs)=>{qs.forEach((q,n)=>{b.append($(`<fieldset><legend>${q.q}</legend><div class="opts">${q.o.map(o=>`<label><input type="radio" name="${a.id}_${n}" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div><p class="exp" hidden>${q.e}</p></fieldset>`))});
+  bar(rev=>{let ok=0;b.querySelectorAll('fieldset').forEach((fs,n)=>{if(rev)fs.querySelectorAll('input').forEach(x=>x.checked=x.value==qs[n].a);const g=fs.querySelector('input:checked')?.value==qs[n].a;ok+=g;cls(fs,g);fs.querySelector('.exp').hidden=!g});return[ok,qs.length]})};
+ const pick=(rows,groups)=>{rows.forEach((r,n)=>b.append($(`<div class="row" role="group" aria-label="${esc(r[0])}"><span>${esc(r[0])}</span><div class="opts in">${groups.map((g,j)=>`<label><input type="radio" name="${a.id}_${n}" value="${j}"><span>${g}</span></label>`).join('')}</div></div>`)));
+  bar(rev=>{let ok=0;b.querySelectorAll('.row').forEach((e,n)=>{if(rev)e.querySelectorAll('input')[rows[n][1]].checked=true;const g=e.querySelector('input:checked')?.value==rows[n][1];ok+=g;cls(e,g)});return[ok,rows.length]})};
+ const cells=(w,hi,nums)=>`<span class="cells">${[...w].map((c,j)=>`<span class="${j===hi?'hi':''}"><input maxlength="1" aria-label="Lletra ${j+1} de ${w.length}" autocapitalize="characters" autocomplete="off">${nums?`<small>${c.charCodeAt(0)-64}</small>`:''}</span>`).join('')}</span>`;
+ const wire=()=>b.querySelectorAll('.cells').forEach(c=>{const I=[...c.querySelectorAll('input')];I.forEach((x,j)=>{x.oninput=()=>{x.value=x.value.toUpperCase();if(x.value&&I[j+1])I[j+1].focus()};x.onkeydown=e=>{if(e.key=='Backspace'&&!x.value&&I[j-1])I[j-1].focus()}})});
+ const markCells=(ws,rev)=>{let ok=0;b.querySelectorAll('.cells').forEach((c,n)=>{const I=[...c.querySelectorAll('input')];if(rev)I.forEach((x,j)=>x.value=ws[n][j]);const g=norm(I.map(x=>x.value||' ').join(''))==norm(ws[n]);ok+=g;cls(c.parentElement,g)});return[ok,ws.length]};
+ const area=(lab,get,set,rows=2)=>{const l=$(`<label class="area"><span>${lab}</span><textarea rows="${rows}"></textarea></label>`),t=l.querySelector('textarea');t.value=get()||'';t.oninput=()=>{set(t.value);upd()};return l};
+ const arr=n=>[()=>s.x?.[n],v=>{s.x=s.x||[];s.x[n]=v}];
+ const T={
+ quiz(){radios(a.q.map(q=>({q:q[0],o:perm(q[1].length).map(j=>q[1][j]),a:q[1][0],e:q[2]})))},
+ vf(){radios(a.q.map(q=>({q:q[0],o:['Vertader','Fals'],a:q[1]?'Vertader':'Fals',e:q[2]})))},
+ class(){pick(perm(a.c.length).map(j=>a.c[j]),a.g)},
+ order(){let o;do o=perm(a.o.length);while(o.every((v,i)=>v==i));const ol=$('<ol class="ord"></ol>');b.append(ol);
+  const draw=(foc)=>{ol.innerHTML='';o.forEach((v,i)=>{const li=$(`<li><span>${a.o[v]}</span><button aria-label="Puja: ${esc(a.o[v])}" ${i?'':'disabled'}>↑</button><button aria-label="Baixa: ${esc(a.o[v])}" ${i<o.length-1?'':'disabled'}>↓</button></li>`);li.querySelectorAll('button').forEach((x,d)=>x.onclick=()=>{const j=i+(d?1:-1);[o[i],o[j]]=[o[j],o[i]];draw([j,d])});ol.append(li)});if(foc){const bs=ol.children[foc[0]].querySelectorAll('button');(bs[foc[1]].disabled?bs[1-foc[1]]:bs[foc[1]]).focus()}};draw();
+  bar(rev=>{if(rev){o=o.map((_,i)=>i);draw()}let ok=0;[...ol.children].forEach((li,i)=>{const g=o[i]==i;ok+=g;cls(li,g)});return[ok,o.length]})},
+ match(){const opts=perm(a.p.length).map(j=>a.p[j][1]);a.p.forEach(p=>{const r=$(`<label class="row"><span>${p[0]}</span>${sel(opts)}</label>`);b.append(r)});
+  bar(rev=>{let ok=0;b.querySelectorAll('.row').forEach((r,n)=>{const x=r.querySelector('select');if(rev)x.value=a.p[n][1];const g=x.value==a.p[n][1];ok+=g;cls(r,g)});return[ok,a.p.length]})},
+ cloze(){const ans=[...a.x.matchAll(/\[(.+?)\]/g)].map(m=>m[1]),op=perm(ans.length).map(j=>ans[j]);b.append($(`<p class="bank">${op.map(o=>`<span>${o}</span>`).join('')}</p>`),$(`<p class="cloze">${a.x.replace(/\[(.+?)\]/g,()=>sel(op).replace('<select','<select aria-label="Paraula que falta"'))}</p>`));
+  bar(rev=>{let ok=0;b.querySelectorAll('select').forEach((x,n)=>{if(rev)x.value=ans[n];const g=x.value==ans[n];ok+=g;cls(x,g)});return[ok,ans.length]})},
+ multi(){const o=perm(a.o.length).map(j=>a.o[j]);b.append($(`<div class="opts in">${o.map(x=>`<label><input type="checkbox"><span>${x[0]}</span></label>`).join('')}</div>`));const e=$(`<p class="exp" hidden>${a.e}</p>`);b.append(e);
+  bar(rev=>{let ok=0;b.querySelectorAll('.opts label').forEach((l,n)=>{const x=l.querySelector('input');if(rev)x.checked=!!o[n][1];const g=x.checked==!!o[n][1];ok+=g;cls(l,g)});e.hidden=!(rev||ok==o.length);return[ok,o.length]})},
+ acro(){a.w.forEach(w=>b.append($(`<div class="word"><p>${w[2]}</p>${cells(w[0],w[1])}</div>`)));wire();const h=$(`<p class="exp" hidden>Paraula amagada: <b>${a.h}</b></p>`);b.append(h);bar(rev=>{const r=markCells(a.w.map(w=>w[0]),rev);h.hidden=r[0]!=r[1];return r})},
+ code(){const L=[...new Set(a.w.join(''))].sort();b.append($(`<p class="bank">${L.map(c=>`<span>${c.charCodeAt(0)-64} = ${c}</span>`).join('')}</p>`));a.w.forEach(w=>b.append($(`<div class="word">${cells(w,-1,1)}</div>`)));wire();bar(rev=>markCells(a.w,rev));b.append(area(a.q,...arr(0)))},
+ mem(){const d=a.p.flatMap((p,i)=>[[p[0],i],[p[1],i]]),o=perm(d.length);let up=[],mv=0,ok=0;const g=$('<div class="mem"></div>'),m=$('<p class="msg" role="status">Intents: 0</p>');o.forEach((j,n)=>{const c=$(`<button aria-label="Carta ${n+1}, tapada">?</button>`);c.onclick=()=>{if(up.length==2||c.classList.contains('up'))return;c.classList.add('up');c.textContent=d[j][0];c.setAttribute('aria-label',d[j][0]);up.push([c,d[j][1]]);if(up.length<2)return;mv++;if(up[0][1]==up[1][1]){up.forEach(x=>x[0].classList.add('good'));up=[];ok++;if(ok==a.p.length){score(ok,ok)}}else{const u=up;setTimeout(()=>{u.forEach(x=>{x[0].classList.remove('up');x[0].textContent='?';x[0].setAttribute('aria-label','Carta tapada')});up=[]},1400)}m.textContent=ok==a.p.length?`Totes trobades en ${mv} intents!`:`Intents: ${mv}`};g.append(c)});b.append(g,m)},
+ hunt(){a.q.forEach((q,n)=>b.append(area(q,...arr(n))))},
+ emo(){s.v=s.v||a.e.map(()=>5);const ch=$('<div class="chart" aria-hidden="true"></div>');const draw=()=>{const W=600,H=170,x=i=>40+i*(W-80)/(s.v.length-1),y=v=>H-25-v*13;ch.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><line x1="20" x2="${W-20}" y1="${y(5)}" y2="${y(5)}" stroke="#b9c6c4" stroke-dasharray="4 5"/><polyline points="${s.v.map((v,i)=>x(i)+','+y(v)).join(' ')}" fill="none" stroke="#1d5c60" stroke-width="4"/>${s.v.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="8" fill="#a3302b"/><text x="${x(i)}" y="${H-4}" text-anchor="middle" font-size="16" fill="#1c2a2d">${i+1}</text>`).join('')}</svg>`};
+  a.e.forEach((e,i)=>{const r=$(`<label class="row"><span>${i+1}. ${e}</span><input type="range" min="0" max="10" value="${s.v[i]}"></label>`);r.querySelector('input').oninput=v=>{s.v[i]=+v.target.value;draw();save()};b.append(r)});draw();b.append(ch,area(a.q,()=>s.x,v=>s.x=v,3))},
+ debate(){const r=$(`<label class="pos"><span>${a.a}</span><input type="range" min="0" max="10" value="${s.v??5}" aria-label="La meua posició entre ${a.a} i ${a.b}"><span>${a.b}</span></label>`);r.querySelector('input').oninput=e=>{s.v=+e.target.value;save()};b.append(r);a.q.forEach((q,n)=>b.append(area(q,...arr(n))))},
+ write(){b.append($(`<p class="bank">${a.s.map(x=>`<span>${x}</span>`).join('')}</p>`));const c=$('<p class="cnt"></p>'),u=()=>{const n=words(s.x);c.textContent=`${n} paraules · mínim ${a.min}`;c.classList.toggle('okc',n>=a.min)};b.append(area('El meu text (pots començar amb alguna de les frases de dalt)',()=>s.x,v=>{s.x=v;u()},9),c);u();s.c=s.c||[];const l=$(`<div class="opts"><p><b>Abans d’entregar, revisa:</b></p>${a.c.map((x,i)=>`<label><input type="checkbox" ${s.c[i]?'checked':''}><span>${x}</span></label>`).join('')}</div>`);l.querySelectorAll('input').forEach((x,i)=>x.onchange=()=>{s.c[i]=x.checked;save()});b.append(l)}};
+ T[a.k]();return el}
+
+function report(){clearInterval(tick);const txt=[];const ans=a=>{const s=S[a.id]||{},o=[];
+  if(a.k=='write'&&s.x)o.push(s.x);if(a.k=='hunt'||a.k=='debate')a.q.forEach((q,i)=>s.x?.[i]&&o.push(q.replace(/\.$/,'')+(/\?$/.test(q)?' ':': ')+s.x[i]));
+  if(a.k=='debate'&&s.v!=null&&done(a))o.unshift(`Posició (0 = ${a.a}, 10 = ${a.b}): ${s.v}`);
+  if(a.k=='emo'&&s.x)o.push('Valors: '+s.v.join(', '),s.x);if(a.k=='code'&&s.x?.[0])o.push(s.x[0]);return o};
+ txt.push('EL DIARI D’ANNE FRANK · INFORME','Nom: '+(S.name||''),'Data: '+new Date().toLocaleDateString('ca-ES'));
+ let h='';F.forEach((f,i)=>{txt.push('',`FRAGMENT ${i+1}. ${f.t}`);h+=`<h2>Fragment ${i+1}. ${f.t}</h2><table><thead><tr><th>Activitat</th><th>Resultat</th><th>Comprovacions</th></tr></thead><tbody>`;
+  f.acts.forEach((a,j)=>{const r=status(a)||'Pendent',A=ans(a),n=OPEN.includes(a.k)?'':(S[a.id]?.n||'');txt.push(`${j+1}. ${a.t}: ${r}${n?` (comprovacions: ${n})`:''}`,...A.map(x=>'   '+x));h+=`<tr><td>${j+1}. ${a.t}${A.map(x=>`<p class="ans">${esc(x)}</p>`).join('')}</td><td>${r}</td><td>${n}</td></tr>`});h+='</tbody></table>'});
+ main.innerHTML=`<p class="back"><a href="#">← Els tres fragments</a></p><h1>El meu informe</h1><p class="lead">${esc(S.name)||'Torna a l’inici per a escriure el teu nom.'}</p><div class="bar"><button class="btn" id="dl">Descarrega l’informe</button><button class="btn alt" id="pr">Imprimix o guarda en PDF</button><button class="btn alt" id="er">Esborra-ho tot</button></div>${h}`;
+ main.querySelector('#dl').onclick=()=>{const l=document.createElement('a');l.href=URL.createObjectURL(new Blob(['\ufeff'+txt.join('\r\n')],{type:'text/plain;charset=utf-8'}));l.download=`Anne Frank - ${(S.name||'informe').replace(/[^\p{L}\p{N} ]/gu,'')}.txt`;l.click()};
+ main.querySelector('#pr').onclick=()=>print();
+ const er=main.querySelector('#er');er.onclick=()=>{if(!er.dataset.y){er.dataset.y=1;er.textContent='Segur? Toca una altra vegada';return}S={};save();report()}}
+function route(){const h=location.hash.slice(1),n=F.findIndex(f=>f.id==h);h=='informe'?report():n>=0?frag(F[n],n):home();scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script></body></html>
